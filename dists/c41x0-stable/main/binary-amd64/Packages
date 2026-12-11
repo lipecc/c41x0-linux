@@ -1,0 +1,168 @@
+Package: c41x0-archive-keyring
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: misc
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 13
+Filename: pool/main/c/c41x0-archive-keyring/c41x0-archive-keyring_1.0.0_all.deb
+Size: 3724
+MD5sum: 062c9c4e6a4de95066159b747b547a96
+SHA1: 2ace4728299f6de4672384b9e5e1c7364549551e
+SHA256: d995444bfa64c5a450885f4acd65bda5e314a480fa57fa149b18c4d5062a8c2a
+SHA512: 4a6a7df3f6a33d235ee0e5283a9965b64514c9387bebe0e5a5ce8c9f171a3a3b2f84175ca7a2968d8cca7c1b3e5628634edfa059124482fe20bf1d97229bbf74
+Homepage: https://c41x0.example
+Description: Chave GPG do repositorio APT do C41X0 Linux
+ Instala /usr/share/keyrings/c41x0-archive-keyring.gpg, usada pelo
+ sources.list.d/c41x0.sources para verificar os pacotes dos canais
+ c41x0-stable e c41x0-edge. A chave privada nunca entra no pacote.
+
+Package: c41x0-calamares-config
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: admin
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 405
+Depends: calamares (>= 3.3), c41x0-branding, pkexec, polkitd
+Filename: pool/main/c/c41x0-calamares-config/c41x0-calamares-config_1.0.0-1_all.deb
+Size: 309028
+MD5sum: e9ebe5b16776b688c8d7079583eba45a
+SHA1: 8120a6afc956227cae503854b2bdfd2bd86c2430
+SHA256: bd995a0a7ea579ef9e94e20f79082260cdc2cb3b5f58ec9a250f561807eafb0d
+SHA512: c98a1835ec869703e5271ff0e6d92bbdb5009015e61f19c30b1e3089efc70144a77e84224d011783ad267e5aedac26390aea1b19b51ce191814cd42d7d366cc6
+Homepage: https://c41x0.example
+Description: Configuracao e tema C41X0 para o instalador Calamares
+ Instala a configuracao em /etc/calamares-c41x0, separada do conffile
+ /etc/calamares/settings.conf do pacote Debian, com branding, stylesheet,
+ modulos de particionamento, unpackfs, bootloader, usuarios e limpeza do
+ ambiente live. Inclui o lancador /usr/bin/c41x0-installer.
+
+Package: c41x0-common
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: python
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 76
+Depends: python3:any, python3-gi, gir1.2-gtk-3.0
+Filename: pool/main/c/c41x0-common/c41x0-common_1.0.0_all.deb
+Size: 16532
+MD5sum: 65108e2282820759922b972be2402808
+SHA1: c83ceae4ec3e2e8c64f2626017dd9d68549bc65b
+SHA256: 8a2dc2f48e23375ffecc6e3dec3fd3a8f19bf7bdcc92fecab0dcada2dae83007
+SHA512: f55da540778c6fdfe96a9a18ca99285f5bebc214ab8b359763f1891535eb51d5140cda46e7db4409da29db9bd65774be62513298cce958bbbfb8b7809d264311
+Homepage: https://c41x0.example
+Description: Biblioteca compartilhada do C41X0 Linux
+ Caminhos XDG, configuração TOML, tokens de tema, logging e backends de
+ sistema usados pelo Painel de Controle e pela Central de Software.
+
+Package: c41x0-control-center
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: admin
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 331
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), network-manager, upower, brightnessctl, x11-xserver-utils, xinput, bluez, cups-client, udisks2, xfconf, xfce4-panel
+Recommends: c41x0-software, libglib2.0-bin, inxi, arandr
+Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.1_all.deb
+Size: 57552
+MD5sum: 66c0bd323a5112ce7a55dc24869f6406
+SHA1: 4cdeaa658d859e9450c8855403516e3f9c603faa
+SHA256: 918b51afa3afaf2a07a48a3e51d5355d9ce8410bee0228a914530e9d610644c8
+SHA512: 3c84b11a88e22674edc0c8d758df2f40a52e9aa89c8e60fa4cde3c7cde0ba958d1fb41d7c65853f3e48a8a92b5e101dd2f2dcfa26e0362c1986c9257d82181f4
+Homepage: https://c41x0.example
+Description: Painel de Controle do C41X0 Linux
+ Central de configurações em GTK3 com aparência clássica e cabeçalho de
+ vidro. Reúne aparência, hardware e sistema, delegando para ferramentas
+ nativas do Debian e usando polkit para ações administrativas.
+
+Package: c41x0-desktop
+Architecture: all
+Version: 1.0.0-1
+Priority: optional
+Section: metapackages
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 9
+Depends: c41x0-shell, c41x0-control-center, c41x0-software, c41x0-welcome, c41x0-common, c41x0-branding
+Recommends: c41x0-archive-keyring, brave-browser
+Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.0-1_all.deb
+Size: 1916
+MD5sum: be86b65c08ff89a35d55a43c71ee2526
+SHA1: ff10a9aac861bca3356c54d07dbbadff9f7827fe
+SHA256: 972733353d023e70467035ee2919c540c461be1c0503abe57fabdf1511a80eb1
+SHA512: 4ffab961efe08277deb1cbd0ab4ecef50c4df616c5e093230fe03a5eec23c28378996268c565f7097496430aca87cbde36b9098c5b83f0484cc359dd3694bf56
+Homepage: https://c41x0.example
+Description: Metapacote do desktop C41X0 Linux
+ Reune a shell XFCE customizada, o Painel de Controle e a Central de
+ Software. Instalar este pacote e o jeito mais simples de deixar o
+ ambiente C41X0 completo em uma instalacao Debian.
+ O navegador padrao e o Brave; o Aurora Player (musica e video) tambem
+ faz parte da experiencia.
+
+Package: c41x0-shell
+Architecture: all
+Version: 1.0.2
+Priority: optional
+Section: x11
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 4247
+Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-lightdm-1, lightdm, xfce4-session, xfwm4, xfce4-panel, xfdesktop4, xfce4-settings, xfconf, gnome-icon-theme, librsvg2-common
+Recommends: thunar, xfce4-terminal, xfce4-appfinder, xfce4-screenshooter, xfce4-panel-profiles, picom, c41x0-branding, c41x0-welcome, lightdm-gtk-greeter
+Suggests: imagemagick
+Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.2_all.deb
+Size: 1738284
+MD5sum: 6945e0b3efe78f4b8a8ec74826ab5799
+SHA1: 08beff5ab674568b56ad19cbb4f4431fc6fa9099
+SHA256: 4589210235ed05d6251fd4a8ca181f6f69ab30fb2b7589b2715f58432c7c390e
+SHA512: 84f2efb68028029efe9a2aecd6fafb00d0f12c1652e353a5f4124ed4fb1242f3ad3e1d7d719464a4f300273de0b04baa47b4480bce2bb2f1dd0a620f4cfa01c1
+Homepage: https://c41x0.example
+Description: Tema e configuracoes do shell C41X0
+ Tema GTK3 "C41X0 Classic", frame "C41X0 Vidro" para o xfwm4, perfil de
+ painel XFCE, atalhos e perfis de desempenho do C41X0 Linux. Inclui os SVGs
+ fontes do frame; os PNG slices sao gerados por render-slices.sh.
+
+Package: c41x0-software
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: admin
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 814
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, polkitd | policykit-1, pkexec, appstream, c41x0-common (>= 1.0)
+Recommends: flatpak, libfuse2t64
+Filename: pool/main/c/c41x0-software/c41x0-software_1.0.1_all.deb
+Size: 515232
+MD5sum: 971cfdc5985e173abb5a7b6a9bd6122d
+SHA1: 8389ce473e32779f654f18f9b59a93f9784b7c69
+SHA256: 4693b135a68348b839b40889e5c5a4e67aab22cad6d22cce5b7390c1ab728a97
+SHA512: 7a6b28442bc8386f31162ba053ca3109aae25c5b19372cfefdd8069963663a94fdd22ea0b346a0f7a817dce35958164c0072a95ee688fff10ae3e016a17e2dc7
+Homepage: https://c41x0.example
+Description: Central de Software do C41X0 Linux
+ Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do
+ repositório C41X0. Usa índice SQLite local com FTS5 e executa operações
+ privilegiadas por um helper próprio via polkit.
+
+Package: c41x0-welcome
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: x11
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 279
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), c41x0-branding
+Recommends: pipewire-bin | pulseaudio-utils | alsa-utils, fonts-liberation2, librsvg2-common
+Filename: pool/main/c/c41x0-welcome/c41x0-welcome_1.0.1_all.deb
+Size: 207552
+MD5sum: 1f5eef3d8ea9421e08a6b3707fbf6013
+SHA1: d69bcdd589959146fb7bffd4a4f6c5ca16226e6a
+SHA256: 4706a81b64bf1afb0fdac0448f1bffe5382f59dbad855eba1db0472b9a4c3cdf
+SHA512: 79bfe3c46c57d728fc249ee48229b4ff75d04a9a210fcaf389d4d88583e0c0006ee0321b3cdd6c0bfd69c9d17926b222ba094f70f77d403a8d78a3f6c6d64f34
+Homepage: https://c41x0.example
+Description: Tela de boas-vindas do C41X0 Linux
+ Janela de primeiro login no estilo classico dos anos 2000, com cartao do
+ usuario, dicas e o tema sonoro original "Aurora de Vidro" (sintetizado a
+ partir de uma partitura em texto). Abre uma vez por usuario e pode ser
+ revista pelo menu Sistema.
+

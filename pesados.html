@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pacotes grandes — C41X0 Linux</title>
+<style>
+:root{--azul:#0b3d91;--azul2:#1e6fd9;--tinta:#0b1f3a;--linha:#b9d4f2;
+      --vidro:rgba(255,255,255,.78);color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:var(--tinta);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+     background:radial-gradient(1200px 600px at 50% -10%,#cfe6ff,#f5f9ff 55%,#eaf2fb)}
+a{color:#0b57c7} a:focus-visible,button:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:1.25rem}
+header.card,.card{background:var(--vidro);border:1px solid var(--linha);border-radius:18px;
+     box-shadow:0 18px 50px rgba(11,61,145,.13);padding:1.25rem;margin:1rem 0}
+h1,h2{color:var(--azul);line-height:1.2} h1{margin:.2rem 0}
+.muted{color:#3b5474} .badge{display:inline-block;border-radius:999px;padding:.2rem .65rem;
+     font-size:.78rem;font-weight:700;border:1px solid var(--linha);background:#fff}
+.bad{color:#8a1c1c;border-color:#e3a7a7;background:#fff1f1}
+.ok{color:#0c5c2e;border-color:#9ed3b0;background:#effaf3}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:.6rem .5rem;border-bottom:1px solid #dbe8f7;text-align:left;vertical-align:top}
+th{color:#173a6b;background:#f3f8ff}
+.sha code{font-size:.72rem;word-break:break-all}
+.btn{display:inline-block;padding:.55rem .9rem;border-radius:10px;text-decoration:none;font-weight:700;
+     color:#fff;background:linear-gradient(#2b7de0,#0b57c7);border:1px solid #084aa8}
+.btn.small{padding:.35rem .6rem;font-size:.82rem}
+pre{background:#081b33;color:#dbeaff;padding:.85rem;border-radius:12px;overflow:auto}
+@media(max-width:720px){table,thead,tbody,th,td,tr{display:block} thead{display:none}
+ td{border:0;padding:.35rem 0} tr{border-bottom:1px solid #dbe8f7;padding:.6rem 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="card">
+  <p class="muted"><a href="./">← Voltar ao repositório C41X0</a></p>
+  <h1>Pacotes grandes (GitHub Releases)</h1>
+  <p>Estes pacotes passam de 25 MiB e não podem ser enviados pelo
+     upload do navegador. Eles ficam na Release
+     <a href="https://github.com/lipecc/c41x0-linux/releases/tag" rel="noopener"><code>v1.0.0</code></a>.
+     Como o APT não aceita URL absoluta em <code>Filename:</code>, eles
+     <strong>não</strong> entram em <code>apt update</code> nem em
+     <code>apt upgrade</code>: o download é manual.</p>
+  <p><span class="badge bad">Fora do índice APT</span>
+     <span class="badge">Gerado em 2026-12-11 02:11 UTC</span></p>
+</header>
+
+<section class="card">
+  <h2>Baixar e instalar</h2>
+  <table>
+    <caption class="muted">Arquivos publicados na Release v1.0.0</caption>
+    <thead><tr><th>Pacote</th><th>Versão</th><th>Tamanho</th><th>SHA256</th><th>Download</th></tr></thead>
+    <tbody>
+<tr><td><strong>aurora-player</strong><br><code>aurora-player_1.1.0_amd64.deb</code></td><td>1.1.0</td><td>76.2 MiB</td><td class="sha"><code>e1cfec6da0f3866298b1e0801da1dfbc4f29ce63eb229641e76310dfdab37bb3</code></td><td><a class="btn small" href="https://github.com/lipecc/c41x0-linux/releases/download/v1.0.0/aurora-player_1.1.0_amd64.deb" rel="noopener">Baixar (.deb)</a></td></tr>
+<tr><td><strong>c41x0-branding</strong><br><code>c41x0-branding_1.0.0_all.deb</code></td><td>1.0.0</td><td>57.5 MiB</td><td class="sha"><code>87f911a6d055476674e2cad0abe0641b7818f9bb63b9b4f7dce841125795a3f7</code></td><td><a class="btn small" href="https://github.com/lipecc/c41x0-linux/releases/download/v1.0.0/c41x0-branding_1.0.0_all.deb" rel="noopener">Baixar (.deb)</a></td></tr>
+    </tbody>
+  </table>
+  <h3>Depois de baixar</h3>
+  <pre>cd ~/Downloads
+sudo apt install ./aurora-player_1.1.0_amd64.deb<br>sudo apt install ./c41x0-branding_1.0.0_all.deb</pre>
+  <p class="muted">Confira o SHA256 antes de instalar:
+     <code>sha256sum nome_do_arquivo.deb</code>. Se faltar dependência,
+     rode <code>sudo apt install -f</code>. Estes dois pacotes são
+     atualizados manualmente, não pelo APT.</p>
+</section>
+
+<footer class="card muted">
+  <p>Repositório: <a href="https://lipecc.github.io/c41x0-linux/">https://lipecc.github.io/c41x0-linux/</a> ·
+     <a href="https://github.com/lipecc/c41x0-linux/releases/tag" rel="noopener">Release v1.0.0</a> ·
+     <a href="pesados.json">pesados.json</a></p>
+</footer>
+</div>
+</body>
+</html>

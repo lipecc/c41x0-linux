@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Repositório APT oficial do C41X0 Linux — canais stable e edge.">
+<meta name="color-scheme" content="light">
+<title>C41X0 Linux — repositório APT</title>
+<style>
+:root{--azul:#0b3d91;--azul2:#1e6fd9;--tinta:#0b1f3a;--linha:#b9d4f2;
+      --vidro:rgba(255,255,255,.78);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--tinta);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+     background:radial-gradient(1200px 620px at 50% -10%,#cfe6ff,#f5f9ff 55%,#eaf2fb)}
+a{color:#0b57c7} a:focus-visible,button:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem;z-index:9}
+.skip:focus{left:.6rem}
+.wrap{max-width:1120px;margin:0 auto;padding:1rem}
+.card{background:var(--vidro);border:1px solid var(--linha);border-radius:18px;
+       box-shadow:0 18px 50px rgba(11,61,145,.13);padding:1.25rem;margin:1rem 0}
+.hero{display:flex;gap:1.25rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+       background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(226,240,255,.82))}
+.brand{display:flex;gap:.9rem;align-items:center}
+.logo{width:64px;height:64px;flex:0 0 64px}
+h1{margin:0;color:var(--azul);font-size:clamp(1.75rem,4vw,2.6rem);letter-spacing:.02em;line-height:1.05}
+h2{color:var(--azul);margin:.2rem 0 .8rem;line-height:1.2}
+h3{margin:.2rem 0 .5rem;color:#173a6b}
+.lead{margin:.35rem 0 0;color:#3b5474;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.badge{display:inline-block;border-radius:999px;padding:.22rem .7rem;font-size:.78rem;
+        font-weight:700;border:1px solid var(--linha);background:#fff}
+.ok{color:#0c5c2e;border-color:#9ed3b0;background:#effaf3}
+.bad{color:#8a1c1c;border-color:#e3a7a7;background:#fff1f1}
+.notice{border-radius:14px;border:1px solid var(--linha);padding:.85rem 1rem;margin:.8rem 1.25rem}
+.notice.bad{background:#fff1f1;border-color:#e3a7a7}
+.notice.ok{background:#effaf3;border-color:#9ed3b0}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1rem;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+pre{background:#081b33;color:#dbeaff;padding:.9rem 1rem;border-radius:12px;overflow:auto;
+     border:1px solid #123b6b}
+pre code{font-size:.82rem;line-height:1.5}
+.step{margin:0 0 1rem}
+.step h3{display:flex;gap:.5rem;align-items:center}
+.num{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;
+      background:var(--azul);color:#fff;font-size:.85rem;flex:0 0 1.6rem}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+caption{text-align:left;color:#3b5474;padding:.2rem 0 .6rem}
+th,td{padding:.6rem .5rem;border-bottom:1px solid #dbe8f7;text-align:left;vertical-align:top}
+th{color:#173a6b;background:#f3f8ff;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+tbody tr:hover{background:#f7fbff}
+.btn{display:inline-block;padding:.55rem .9rem;border-radius:10px;text-decoration:none;font-weight:700;
+      color:#fff;background:linear-gradient(#2b7de0,#0b57c7);border:1px solid #084aa8;
+      box-shadow:0 6px 14px rgba(11,87,199,.22)}
+.btn.small{padding:.32rem .58rem;font-size:.8rem;box-shadow:none}
+.btn:hover{filter:brightness(1.06)}
+.pkg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:.9rem}
+.pkg{border:1px solid var(--linha);border-radius:14px;padding:1rem;background:#fff}
+.sha code{font-size:.72rem;word-break:break-all;color:#24446e}
+.muted{color:#3b5474}
+.note{font-size:.88rem;color:#3b5474}
+footer{text-align:center;color:#3b5474;font-size:.9rem;padding:1rem}
+ul{padding-left:1.2rem} li{margin:.25rem 0}
+@media(max-width:680px){
+  .wrap{padding:.6rem} .card{padding:1rem;border-radius:14px}
+  .tablewrap{overflow-x:auto} table{min-width:720px}
+  .hero{gap:.8rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="wrap">
+
+<header class="card hero">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Logo C41X0">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#7fc4ff"/><stop offset=".55" stop-color="#1e6fd9"/>
+        <stop offset="1" stop-color="#0b3d91"/></linearGradient></defs>
+      <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#g)"/>
+      <path d="M20 20h24v8H28v16h-8z" fill="#fff" opacity=".95"/>
+      <path d="M36 30h8v14H30v-8h6z" fill="#cfe6ff"/>
+      <path d="M8 12h48" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+    </svg>
+    <div>
+      <h1>C41X0 Linux</h1>
+      <p class="lead">Repositório APT oficial — atualizações do sistema, shell,
+         central de software e aplicativos C41X0.</p>
+      <div class="chips">
+        <span class="badge">8 pacotes no APT</span>
+        <span class="badge">2 em Releases</span>
+        <span class="badge ok">Assinado</span>
+        <span class="badge">Gerado em 2026-12-11 02:11 UTC</span>
+      </div>
+    </div>
+  </div>
+  <p><a class="btn" href="#instalar">Como instalar</a></p>
+</header>
+
+
+<div class="notice ok" role="note">
+  <strong>Repositório assinado.</strong> Os índices têm <code>InRelease</code> e
+  <code>Release.gpg</code> feitos com a chave
+  <code>78131F135358B9CF51C98B7957B3CD6C01A9897E</code>. Confira a chave em
+  <a href="c41x0-archive-keyring.asc">c41x0-archive-keyring.asc</a>.
+  O APT valida a assinatura graças ao <code>Signed-By</code>.
+</div>
+
+<main id="conteudo">
+
+<div class="grid">
+  <section class="card" id="instalar">
+    <h2>Instalar o repositório</h2>
+
+    <div class="step">
+      <h3><span class="num">1</span> Baixe a chave pública</h3>
+      <p class="note">A chave também vem no pacote
+        <code>c41x0-archive-keyring</code>. Links:
+        <a href="c41x0-archive-keyring.gpg">.gpg</a> ·
+        <a href="c41x0-archive-keyring.asc">.asc</a>.</p>
+      <pre><code>sudo install -d -m 0755 /usr/share/keyrings
+curl -fsSL https://lipecc.github.io/c41x0-linux/c41x0-archive-keyring.gpg \
+  | sudo tee /usr/share/keyrings/c41x0-archive-keyring.gpg &gt;/dev/null
+sudo chmod 0644 /usr/share/keyrings/c41x0-archive-keyring.gpg</code></pre>
+    </div>
+
+    <div class="step">
+      <h3><span class="num">2</span> Crie o arquivo de fonte (deb822)</h3>
+      <p class="note">Recomendado: <code>/etc/apt/sources.list.d/c41x0.sources</code></p>
+      <pre><code>Types: deb
+URIs: https://lipecc.github.io/c41x0-linux
+Suites: c41x0-stable
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/c41x0-archive-keyring.gpg
+Enabled: yes</code></pre>
+      <p class="note">Ou, em uma linha
+        (<code>/etc/apt/sources.list.d/c41x0.list</code>):</p>
+      <pre><code>deb [signed-by=/usr/share/keyrings/c41x0-archive-keyring.gpg] https://lipecc.github.io/c41x0-linux c41x0-stable main</code></pre>
+      
+    </div>
+
+    <div class="step">
+      <h3><span class="num">3</span> Atualize e instale</h3>
+      <pre><code>sudo apt update
+sudo apt install c41x0-common c41x0-shell c41x0-software</code></pre>
+      <p class="note">Vários pacotes (<code>c41x0-desktop</code>,
+        <code>c41x0-welcome</code> e <code>c41x0-calamares-config</code>)
+        dependem de <code>c41x0-branding</code>, que está nas Releases
+        (pacote grande). Instale-o manualmente antes, se quiser esses
+        pacotes pelo APT.</p>
+    </div>
+  </section>
+
+  <aside class="card">
+    <h2>Canais</h2>
+    <h3>c41x0-stable <span class="badge ok">padrão</span></h3>
+    <p class="note">Pacotes testados. Pin 500. É o canal usado por
+      <code>apt upgrade</code>.</p>
+    <pre><code>Suites: c41x0-stable</code></pre>
+
+    <h3>c41x0-edge <span class="badge">opcional</span></h3>
+    <p class="note">Atualizações mais novas, pin 100. Nesta publicação o canal
+      está vazio. Para usar, adicione <code>c41x0-edge</code> à linha
+      <code>Suites:</code> e instale com
+      <code>apt install -t c41x0-edge &lt;pacote&gt;</code>.</p>
+    <pre><code>Suites: c41x0-stable c41x0-edge</code></pre>
+
+    <h3>Assinatura</h3>
+    <p class="note">Fingerprint da chave:
+      <code>78131F135358B9CF51C98B7957B3CD6C01A9897E</code></p>
+    <p class="note">Verificação manual:
+      <code>gpg --show-keys c41x0-archive-keyring.asc</code></p>
+  </aside>
+</div>
+
+<section class="card">
+  <h2>Pacotes no repositório APT</h2>
+  <p class="muted">8 pacote(s) · 2.7 MiB no total.
+     Todos com menos de 25 MiB, prontos para o upload pelo navegador.</p>
+  <div class="tablewrap">
+  <table>
+    <caption>Índice do canal <code>c41x0-stable</code> (amd64)</caption>
+    <thead><tr><th>Pacote</th><th>Versão</th><th>Arch</th><th>Tamanho</th>
+      <th>Descrição</th><th>Download</th></tr></thead>
+    <tbody>
+<tr><td><strong>c41x0-archive-keyring</strong><br><code>c41x0-archive-keyring_1.0.0_all.deb</code></td><td>1.0.0</td><td>all</td><td>4 KiB</td><td>Chave GPG do repositorio APT do C41X0 Linux</td><td><a class="btn small" href="pool/main/c/c41x0-archive-keyring/c41x0-archive-keyring_1.0.0_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-calamares-config</strong><br><code>c41x0-calamares-config_1.0.0-1_all.deb</code></td><td>1.0.0-1</td><td>all</td><td>302 KiB</td><td>Configuracao e tema C41X0 para o instalador Calamares</td><td><a class="btn small" href="pool/main/c/c41x0-calamares-config/c41x0-calamares-config_1.0.0-1_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-common</strong><br><code>c41x0-common_1.0.0_all.deb</code></td><td>1.0.0</td><td>all</td><td>16 KiB</td><td>Biblioteca compartilhada do C41X0 Linux</td><td><a class="btn small" href="pool/main/c/c41x0-common/c41x0-common_1.0.0_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-control-center</strong><br><code>c41x0-control-center_1.0.1_all.deb</code></td><td>1.0.1</td><td>all</td><td>56 KiB</td><td>Painel de Controle do C41X0 Linux</td><td><a class="btn small" href="pool/main/c/c41x0-control-center/c41x0-control-center_1.0.1_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-desktop</strong><br><code>c41x0-desktop_1.0.0-1_all.deb</code></td><td>1.0.0-1</td><td>all</td><td>2 KiB</td><td>Metapacote do desktop C41X0 Linux</td><td><a class="btn small" href="pool/main/c/c41x0-desktop/c41x0-desktop_1.0.0-1_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-shell</strong><br><code>c41x0-shell_1.0.2_all.deb</code></td><td>1.0.2</td><td>all</td><td>1.7 MiB</td><td>Tema e configuracoes do shell C41X0</td><td><a class="btn small" href="pool/main/c/c41x0-shell/c41x0-shell_1.0.2_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-software</strong><br><code>c41x0-software_1.0.1_all.deb</code></td><td>1.0.1</td><td>all</td><td>503 KiB</td><td>Central de Software do C41X0 Linux</td><td><a class="btn small" href="pool/main/c/c41x0-software/c41x0-software_1.0.1_all.deb" download>Baixar</a></td></tr>
+<tr><td><strong>c41x0-welcome</strong><br><code>c41x0-welcome_1.0.1_all.deb</code></td><td>1.0.1</td><td>all</td><td>203 KiB</td><td>Tela de boas-vindas do C41X0 Linux</td><td><a class="btn small" href="pool/main/c/c41x0-welcome/c41x0-welcome_1.0.1_all.deb" download>Baixar</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="card" id="pesados">
+  <h2>Pacotes grandes (GitHub Releases)</h2>
+  <p class="muted">Acima de 25 MiB, fora do índice APT. O
+     <strong>download é manual</strong>: <code>apt update</code> e
+     <code>apt upgrade</code> não cobrem estes arquivos. Detalhes e hashes em
+     <a href="pesados.html">pesados.html</a> e
+     <a href="pesados.json">pesados.json</a>.</p>
+  <div class="pkg-grid">
+
+<article class="pkg">
+  <h3>aurora-player</h3>
+  <p class="muted">Aurora Player — reprodutor de mídia do C41X0 Linux</p>
+  <p><span class="badge">1.1.0</span>
+     <span class="badge">amd64</span>
+     <span class="badge">76.2 MiB</span></p>
+  <p class="sha"><strong>SHA256</strong><br><code>e1cfec6da0f3866298b1e0801da1dfbc4f29ce63eb229641e76310dfdab37bb3</code></p>
+  <p><a class="btn" href="https://github.com/lipecc/c41x0-linux/releases/download/v1.0.0/aurora-player_1.1.0_amd64.deb" rel="noopener">Baixar da Release v1.0.0</a></p>
+</article>
+
+<article class="pkg">
+  <h3>c41x0-branding</h3>
+  <p class="muted">Identidade visual do C41X0 Linux</p>
+  <p><span class="badge">1.0.0</span>
+     <span class="badge">all</span>
+     <span class="badge">57.5 MiB</span></p>
+  <p class="sha"><strong>SHA256</strong><br><code>87f911a6d055476674e2cad0abe0641b7818f9bb63b9b4f7dce841125795a3f7</code></p>
+  <p><a class="btn" href="https://github.com/lipecc/c41x0-linux/releases/download/v1.0.0/c41x0-branding_1.0.0_all.deb" rel="noopener">Baixar da Release v1.0.0</a></p>
+</article>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Segurança e transparência</h2>
+  <ul>
+    <li>Baixe a chave apenas por HTTPS deste site e confira o fingerprint
+      <code>78131F135358B9CF51C98B7957B3CD6C01A9897E</code>.</li>
+    <li>Não use <code>Trusted: yes</code> em produção: ele desliga a
+      verificação de assinatura.</li>
+    <li>Pacotes grandes vêm de GitHub Releases; confira o SHA256 publicado
+      aqui antes de instalar.</li>
+    <li>Este site é estático: não coleta dados, não usa CDN nem JavaScript
+      de terceiros.</li>
+  </ul>
+  <p class="note">Publicação e manutenção:
+    <a href="COMO-PUBLICAR.md">COMO-PUBLICAR.md</a> ·
+    <a href="pesados.html">pacotes grandes</a> ·
+    <a href="robots.txt">robots.txt</a></p>
+</section>
+
+</main>
+
+<footer>
+  <p>C41X0 Linux · repositório APT ·
+     <a href="https://lipecc.github.io/c41x0-linux/">https://lipecc.github.io/c41x0-linux/</a></p>
+  <p>Gerado em 2026-12-11 02:11 UTC por <code>scripts/site-build.sh</code>.
+     Conteúdo estático, sem rastreadores.</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: c41x0-stable
+Components: main
+Date: Fri, 11 Dec 2026 02:11:10 +0000
+Description: Repositório APT do C41X0 Linux (c41x0-stable)
+Label: C41X0 Linux
+Origin: C41X0
+Suite: c41x0-stable
+MD5Sum:
+ aa80b635c89df210a8e05f2bd35ece04             8006 main/binary-amd64/Packages
+ b620d70027d3990c7b13141544e5a389             3511 main/binary-amd64/Packages.gz
+SHA1:
+ b3aa6752fc396e2b4012409dc4b54406c384dc0e             8006 main/binary-amd64/Packages
+ a73f6e23e53cd42d1d58df276499f58965aa323b             3511 main/binary-amd64/Packages.gz
+SHA256:
+ ae568f1b4b4bc35b2f64fcce228ab262cc46ccaba040696b694e1edcd0c7adbf             8006 main/binary-amd64/Packages
+ 9c436d5063b4e70255ccd537b4fd541275d342e6cfe997ae59448d413d33eca6             3511 main/binary-amd64/Packages.gz
+SHA512:
+ df2b31d904cc5b6873d383e9866887ad7cd0b7c00ded3dd7dd9a5d05269eba8ad0988a36edb4bca70a49624b39ae4cd033d20aa6ab14e839aaeea9031acce61a             8006 main/binary-amd64/Packages
+ 2bce454f54e7b971cd17504d7e2837a5d4cf9759a11b7e00fceb2638b652f837615e6ae0feebdeab6f729b7f1470e4487e2e85218b595c59a042552fd446d2f1             3511 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEeBMfE1NYuc9RyYt5V7PNbAGpiX4FAmsbW74ACgkQV7PNbAGp
+iX5trBAAidwg7wge9QbC0bcTiGo6WQSB1bq01zrCAlRQvine0dEkKjkogPGF91E9
+xDhCXe9m5SNzyEo2iwVy0XoscLkXrSTMho+3uHZRYxizVZylvyzdTgZojJW1/XKc
+FU6zTvCo0M0WBKR/XpDHJizu1gJbJr259DUOjnvQ3O2/a4Mw+w48CPxWCjsq0NWz
+/dAAvoBwf5McTeylz3pGoOnJRUzVdupYoM874nTZdFNd/EbWt4pnD8a+soxv47Wb
+2WeNvRrAvDXZbS1lbkL1eIEwEIdkvw/xAe+lGVsv9OtH+XMyxkyOWPEWdTZSOWAu
+XF/Y/rR/Qglu3cmAepIM4m7rzXjABaVGfxlj9xDASEPgRAVBevXQg1mrEZ1aMKL5
+sytFX7GasCoceD+pdrJbwSbpSk7+SrNzydoW6qo+1UTHPE0noWl0Mu6IJr/HNI/A
+ETrubeARW+GPeRMiT+TIBAXCmxAtfQh203zzc8t6fGNDZ6jsHMDUamoT3ydKBg79
+7sAPZUpEBZFjIMSSjjRjdDxnfJdb9ROdezr7HtBMTm08+ybzumEcjE8brwOj/4cB
+/SYE2PJ6cNL+AXfqtOj+k2tL02keXeNR108/0MBgog7mT7ZKTPR935Z1W8u12j/o
+raW/aVbKt8MPx8dn409ovefwr5ek50nHS7vzTzJfaABY+np9TB8=
+=DktJ
+-----END PGP SIGNATURE-----

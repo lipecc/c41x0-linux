@@ -1,0 +1,40 @@
+{
+  "generated": "2026-12-11 02:11 UTC",
+  "repository": "lipecc/c41x0-linux",
+  "site_url": "https://lipecc.github.io/c41x0-linux",
+  "tag": "v1.0.0",
+  "release_page": "https://github.com/lipecc/c41x0-linux/releases/tag",
+  "note": "Assets de GitHub Releases ficam fora da raiz do Pages. O APT não aceita URL absoluta no campo Filename (ele concatena a URL do repositório e devolve 404), então estes pacotes são download manual e não entram em 'apt update'/'apt upgrade'.",
+  "packages": [
+    {
+      "name": "aurora-player",
+      "version": "1.1.0",
+      "arch": "amd64",
+      "architecture": "amd64",
+      "description": "Aurora Player — reprodutor de mídia do C41X0 Linux",
+      "size": 79947012,
+      "size_human": "76.2 MiB",
+      "sha256": "e1cfec6da0f3866298b1e0801da1dfbc4f29ce63eb229641e76310dfdab37bb3",
+      "filename": "aurora-player_1.1.0_amd64.deb",
+      "path": "pool/main/a/aurora-player/aurora-player_1.1.0_amd64.deb",
+      "pooled": false,
+      "heavy": true,
+      "url": "https://github.com/lipecc/c41x0-linux/releases/download/v1.0.0/aurora-player_1.1.0_amd64.deb"
+    },
+    {
+      "name": "c41x0-branding",
+      "version": "1.0.0",
+      "arch": "all",
+      "architecture": "all",
+      "description": "Identidade visual do C41X0 Linux",
+      "size": 60318984,
+      "size_human": "57.5 MiB",
+      "sha256": "87f911a6d055476674e2cad0abe0641b7818f9bb63b9b4f7dce841125795a3f7",
+      "filename": "c41x0-branding_1.0.0_all.deb",
+      "path": "pool/main/c/c41x0-branding/c41x0-branding_1.0.0_all.deb",
+      "pooled": false,
+      "heavy": true,
+      "url": "https://github.com/lipecc/c41x0-linux/releases/download/v1.0.0/c41x0-branding_1.0.0_all.deb"
+    }
+  ]
+}
