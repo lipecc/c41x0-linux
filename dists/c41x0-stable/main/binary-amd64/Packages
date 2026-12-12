@@ -26,11 +26,11 @@ Maintainer: C41X0 Team <dev@c41x0.example>
 Installed-Size: 405
 Depends: calamares (>= 3.3), c41x0-branding, pkexec, polkitd
 Filename: pool/main/c/c41x0-calamares-config/c41x0-calamares-config_1.0.0-1_all.deb
-Size: 309028
-MD5sum: e9ebe5b16776b688c8d7079583eba45a
-SHA1: 8120a6afc956227cae503854b2bdfd2bd86c2430
-SHA256: bd995a0a7ea579ef9e94e20f79082260cdc2cb3b5f58ec9a250f561807eafb0d
-SHA512: c98a1835ec869703e5271ff0e6d92bbdb5009015e61f19c30b1e3089efc70144a77e84224d011783ad267e5aedac26390aea1b19b51ce191814cd42d7d366cc6
+Size: 309380
+MD5sum: bdc71f7a613fec7385ce55513edf7c32
+SHA1: 91a2f3d6ca645065a0bc854c20b711564b7914cc
+SHA256: 50e5518b844658c699ac9a0ce9210a910019051e650052f1a9d36dd534da6e1e
+SHA512: 5b96d6cabf0acbb5ce545298e50990974b77266318099d6c14259e1312ac0f5933378bafd78e33108b16116f166ad0c02cd9ce89a34d80a9d5b8e3bf31f42b03
 Homepage: https://c41x0.example
 Description: Configuracao e tema C41X0 para o instalador Calamares
  Instala a configuracao em /etc/calamares-c41x0, separada do conffile
@@ -47,11 +47,11 @@ Maintainer: C41X0 Team <dev@c41x0.example>
 Installed-Size: 76
 Depends: python3:any, python3-gi, gir1.2-gtk-3.0
 Filename: pool/main/c/c41x0-common/c41x0-common_1.0.0_all.deb
-Size: 16532
-MD5sum: 65108e2282820759922b972be2402808
-SHA1: c83ceae4ec3e2e8c64f2626017dd9d68549bc65b
-SHA256: 8a2dc2f48e23375ffecc6e3dec3fd3a8f19bf7bdcc92fecab0dcada2dae83007
-SHA512: f55da540778c6fdfe96a9a18ca99285f5bebc214ab8b359763f1891535eb51d5140cda46e7db4409da29db9bd65774be62513298cce958bbbfb8b7809d264311
+Size: 16652
+MD5sum: 12e57cf64082b1339d6448b9c3b172ba
+SHA1: c2fb58812319720f10f7b739ef7f577f2aac6a48
+SHA256: d53313231708acf92ba5f7ac104c74ece46dfeb9272390b406eb76ccb91febf5
+SHA512: ccfee5752b7ee944498c87c3c85829ec879f96c102f6923d1a29411c8a774963b32798342a7581524edaa07a7832502f0e1b204f78365462fdc74ebb5c4d0f40
 Homepage: https://c41x0.example
 Description: Biblioteca compartilhada do C41X0 Linux
  Caminhos XDG, configuração TOML, tokens de tema, logging e backends de
@@ -63,15 +63,15 @@ Version: 1.0.1
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 331
+Installed-Size: 332
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), network-manager, upower, brightnessctl, x11-xserver-utils, xinput, bluez, cups-client, udisks2, xfconf, xfce4-panel
 Recommends: c41x0-software, libglib2.0-bin, inxi, arandr
 Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.1_all.deb
-Size: 57552
-MD5sum: 66c0bd323a5112ce7a55dc24869f6406
-SHA1: 4cdeaa658d859e9450c8855403516e3f9c603faa
-SHA256: 918b51afa3afaf2a07a48a3e51d5355d9ce8410bee0228a914530e9d610644c8
-SHA512: 3c84b11a88e22674edc0c8d758df2f40a52e9aa89c8e60fa4cde3c7cde0ba958d1fb41d7c65853f3e48a8a92b5e101dd2f2dcfa26e0362c1986c9257d82181f4
+Size: 57684
+MD5sum: db8eb6f2678368f34b314564306eec31
+SHA1: ec4507186fdb611242207df810cf8e7e4616160a
+SHA256: e647d630400e7bb87e48ac84414e848c871c91aa850e9cb704a282d53f28d79f
+SHA512: fcf1b76717c5a78f53a16ea7dd95bb8d21bc2916c1f2dbaa9a574b0d4eb9b56f91baad5528ca7a12dc0ff3aaa819a2d7c08c4efeed1df30801d7edee02cf3d58
 Homepage: https://c41x0.example
 Description: Painel de Controle do C41X0 Linux
  Central de configurações em GTK3 com aparência clássica e cabeçalho de
@@ -107,16 +107,16 @@ Version: 1.0.2
 Priority: optional
 Section: x11
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 4247
+Installed-Size: 4132
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-lightdm-1, lightdm, xfce4-session, xfwm4, xfce4-panel, xfdesktop4, xfce4-settings, xfconf, gnome-icon-theme, librsvg2-common
 Recommends: thunar, xfce4-terminal, xfce4-appfinder, xfce4-screenshooter, xfce4-panel-profiles, picom, c41x0-branding, c41x0-welcome, lightdm-gtk-greeter
 Suggests: imagemagick
 Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.2_all.deb
-Size: 1738284
-MD5sum: 6945e0b3efe78f4b8a8ec74826ab5799
-SHA1: 08beff5ab674568b56ad19cbb4f4431fc6fa9099
-SHA256: 4589210235ed05d6251fd4a8ca181f6f69ab30fb2b7589b2715f58432c7c390e
-SHA512: 84f2efb68028029efe9a2aecd6fafb00d0f12c1652e353a5f4124ed4fb1242f3ad3e1d7d719464a4f300273de0b04baa47b4480bce2bb2f1dd0a620f4cfa01c1
+Size: 1705868
+MD5sum: 03e4196f102d39be3d1dac8fe2963c80
+SHA1: 97bdb0e7d3530ffc4000daabf07547674a762dbb
+SHA256: 8974acd33dd3ee0d25827f3f0fa6f00dfc4fd8da4f0df9f90ce74baf3ae32957
+SHA512: c8784e0894cea702610b46f610494401582af20aa38666130359d7473c176b7675a8d40135f9f354b9b836d6612b24f5ed3efcf87c42fb6daa7b5e32f9a8a567
 Homepage: https://c41x0.example
 Description: Tema e configuracoes do shell C41X0
  Tema GTK3 "C41X0 Classic", frame "C41X0 Vidro" para o xfwm4, perfil de
@@ -129,15 +129,15 @@ Version: 1.0.1
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 814
+Installed-Size: 846
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, polkitd | policykit-1, pkexec, appstream, c41x0-common (>= 1.0)
 Recommends: flatpak, libfuse2t64
 Filename: pool/main/c/c41x0-software/c41x0-software_1.0.1_all.deb
-Size: 515232
-MD5sum: 971cfdc5985e173abb5a7b6a9bd6122d
-SHA1: 8389ce473e32779f654f18f9b59a93f9784b7c69
-SHA256: 4693b135a68348b839b40889e5c5a4e67aab22cad6d22cce5b7390c1ab728a97
-SHA512: 7a6b28442bc8386f31162ba053ca3109aae25c5b19372cfefdd8069963663a94fdd22ea0b346a0f7a817dce35958164c0072a95ee688fff10ae3e016a17e2dc7
+Size: 521076
+MD5sum: 91305e823996e7589da19041200af7ad
+SHA1: 2035822b60d54afeaa17176f0e02e6ad3e1a015a
+SHA256: 3073fc50de0162ee35ac2a92447388470476b8a62bb5879ecc406b8536c73412
+SHA512: 7c93f1a84efb0eeee0e14302f9829a275e3786e22403fc116bcd3de522c2d56be07b356728c7e9a9d6dba6aab8d3f43f8dd5ecc1b6b98bad86942e2c8fa4f7bf
 Homepage: https://c41x0.example
 Description: Central de Software do C41X0 Linux
  Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do
@@ -154,11 +154,11 @@ Installed-Size: 279
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), c41x0-branding
 Recommends: pipewire-bin | pulseaudio-utils | alsa-utils, fonts-liberation2, librsvg2-common
 Filename: pool/main/c/c41x0-welcome/c41x0-welcome_1.0.1_all.deb
-Size: 207552
-MD5sum: 1f5eef3d8ea9421e08a6b3707fbf6013
-SHA1: d69bcdd589959146fb7bffd4a4f6c5ca16226e6a
-SHA256: 4706a81b64bf1afb0fdac0448f1bffe5382f59dbad855eba1db0472b9a4c3cdf
-SHA512: 79bfe3c46c57d728fc249ee48229b4ff75d04a9a210fcaf389d4d88583e0c0006ee0321b3cdd6c0bfd69c9d17926b222ba094f70f77d403a8d78a3f6c6d64f34
+Size: 207548
+MD5sum: f847c0706e3b5c5edd087da956de1cde
+SHA1: cd657ce1d2189b5db39350fb5e927bdcdc1768b1
+SHA256: 1a14ffec755e4bb19ff36e9e3d43297b8184fc352f054e02935c4cfe8f62f288
+SHA512: 82a0d2d825dae5757e3f6e47acfb1308c2e9ee75285a5ef340d2fd206f6b547cd1bf9d2765f0839cf7b42141af7f583c34dc7a89c606ef4ca641bc79d368908a
 Homepage: https://c41x0.example
 Description: Tela de boas-vindas do C41X0 Linux
  Janela de primeiro login no estilo classico dos anos 2000, com cartao do
