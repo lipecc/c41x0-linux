@@ -103,20 +103,20 @@ Description: Metapacote do desktop C41X0 Linux
 
 Package: c41x0-shell
 Architecture: all
-Version: 1.0.2
+Version: 1.0.3
 Priority: optional
 Section: x11
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 4132
+Installed-Size: 4140
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-lightdm-1, lightdm, xfce4-session, xfwm4, xfce4-panel, xfdesktop4, xfce4-settings, xfconf, gnome-icon-theme, librsvg2-common
 Recommends: thunar, xfce4-terminal, xfce4-appfinder, xfce4-screenshooter, xfce4-panel-profiles, picom, c41x0-branding, c41x0-welcome, lightdm-gtk-greeter
 Suggests: imagemagick
-Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.2_all.deb
-Size: 1705868
-MD5sum: 03e4196f102d39be3d1dac8fe2963c80
-SHA1: 97bdb0e7d3530ffc4000daabf07547674a762dbb
-SHA256: 8974acd33dd3ee0d25827f3f0fa6f00dfc4fd8da4f0df9f90ce74baf3ae32957
-SHA512: c8784e0894cea702610b46f610494401582af20aa38666130359d7473c176b7675a8d40135f9f354b9b836d6612b24f5ed3efcf87c42fb6daa7b5e32f9a8a567
+Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.3_all.deb
+Size: 1707000
+MD5sum: 9fbbde2dc3732fc4ab0b96275c0f56e3
+SHA1: 2bd8358b058bfa7e440181b58dd4eaf1d587ef7f
+SHA256: f0cf9f52a5a8eb1acd2c004bd894622f498474b86eaa01a1d81095b4f8bc9439
+SHA512: ef984c880aea713bb032fc7dd9a46b489839e3ddb4af1e1bf9e53e47285e315b0775a6700a8e3a962a4c3bd2b7b7ebed7dea99a4b72fc51863748f1ce1e415a2
 Homepage: https://c41x0.example
 Description: Tema e configuracoes do shell C41X0
  Tema GTK3 "C41X0 Classic", frame "C41X0 Vidro" para o xfwm4, perfil de
@@ -125,19 +125,19 @@ Description: Tema e configuracoes do shell C41X0
 
 Package: c41x0-software
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 846
+Installed-Size: 856
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, polkitd | policykit-1, pkexec, appstream, c41x0-common (>= 1.0)
 Recommends: flatpak, libfuse2t64
-Filename: pool/main/c/c41x0-software/c41x0-software_1.0.1_all.deb
-Size: 521076
-MD5sum: 91305e823996e7589da19041200af7ad
-SHA1: 2035822b60d54afeaa17176f0e02e6ad3e1a015a
-SHA256: 3073fc50de0162ee35ac2a92447388470476b8a62bb5879ecc406b8536c73412
-SHA512: 7c93f1a84efb0eeee0e14302f9829a275e3786e22403fc116bcd3de522c2d56be07b356728c7e9a9d6dba6aab8d3f43f8dd5ecc1b6b98bad86942e2c8fa4f7bf
+Filename: pool/main/c/c41x0-software/c41x0-software_1.0.2_all.deb
+Size: 523752
+MD5sum: 887da153fcf8027a534cef9911446ed4
+SHA1: ebfea6fbaf31cd5334d8651726979fec4cff03e1
+SHA256: 80fba7524f4335e468be152fc4fa58ca355e1a900fdd8857d55c2ac990a06b25
+SHA512: f569785a8569ed128f32425467405c5adf7feb97cfc58a5e05bbef676458ae70974379a2a843fc075cbd178407125df8e19ef1cec0a8c69f06726a8a394965e3
 Homepage: https://c41x0.example
 Description: Central de Software do C41X0 Linux
  Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do

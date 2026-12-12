@@ -4,36 +4,36 @@ Hash: SHA512
 Architectures: amd64
 Codename: c41x0-stable
 Components: main
-Date: Sat, 12 Dec 2026 17:30:59 +0000
+Date: Sat, 12 Dec 2026 18:48:06 +0000
 Description: Repositório APT do C41X0 Linux (c41x0-stable)
 Label: C41X0 Linux
 Origin: C41X0
 Suite: c41x0-stable
 MD5Sum:
- 5a1a096b11e89200c8b29a4813bcb71f             8006 main/binary-amd64/Packages
- bbddc37da9743f3423a5dc3d542429a3             3510 main/binary-amd64/Packages.gz
+ f4b24cb5b9f41a2de788910f667e028a             8006 main/binary-amd64/Packages
+ fa733539d7871724ba50df77bb8bdc47             3516 main/binary-amd64/Packages.gz
 SHA1:
- c206709a0ca176d3c612be9490cda46791e7c888             8006 main/binary-amd64/Packages
- 77b069a0fbf7ba662091f2d633b9cb20bbe3a625             3510 main/binary-amd64/Packages.gz
+ a2cb815d23186bbf603586687b8e7f7478aa2dd0             8006 main/binary-amd64/Packages
+ 6d3b0e878116bf83c91c1326389ccc3fa6627010             3516 main/binary-amd64/Packages.gz
 SHA256:
- 97e047cb4e1f75b00d6e690fc47adcfa51f868ad45e8220d3234f12bb270f8c4             8006 main/binary-amd64/Packages
- cc77b3567ccdcb762981a704c487d647d64f0a58991fd7941047eb4e724004ec             3510 main/binary-amd64/Packages.gz
+ a2d21075e2489d3c0964619ca4379953515489c1952668ffa695313a55e018e6             8006 main/binary-amd64/Packages
+ 16612b1a36ea593b9326e345691274a937f5dc5dddec705d5763e5e53bff3b70             3516 main/binary-amd64/Packages.gz
 SHA512:
- 3e14a684ed970bbcc5b54fed2b47f47ebee3d9072355f65c6129ab80281a17758d9cc1e35aeefa04f78b26085bd5b6253cc698cd3161141b156552f5e51b261a             8006 main/binary-amd64/Packages
- 265ccd1b1ea105df552d934dd6c2498cb68467b71c616f5a7def5ac1fcb081bc19f98e7c72b19db06daede8c966f60efd11c4fe079b9fffb06078ad1f33b3788             3510 main/binary-amd64/Packages.gz
+ d25df6bd57f678f5a52750e5bfb621dca4c523c4ee82801b88bd95e06a419b57ff4267fe440b6ae1dfd7513090b1364036feb661f855b713472ce2c31b0228a7             8006 main/binary-amd64/Packages
+ e87854f820bda9c448c1ea1ddc0c341042568cace66388fb5bca4824672eadec0b44d0fca940e41aedaec3ca75dc44298c63450742b0a26567a971e0da5d3e46             3516 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEeBMfE1NYuc9RyYt5V7PNbAGpiX4FAmsdhNMACgkQV7PNbAGp
-iX5Pbw/9G/V5LGqnNYeIgfointCljXZRv1cz6bVKxC6mRMaFCZuaKmIP9WZSHfG0
-SjrMGAxHzA8XgBIqkeUKg9OcdMTCRRTRIXyYjthdDVab6Vuq6al409pNTFlvcu+8
-Sii8T39hzKs8GBV8fdwYdvrBqZrJccuHcRu+7J6MgKKMDN3fSHMk4Z3oCv2oF91g
-V8tIpdJSO6pKQwdbAgjyAif4RUE9CNOuaywLJeqQAC9pfwTm9ZgLCgS95dBRpKZg
-SKcJKpY7+pd03Av2CE0iReL8YZSaxPDhXRkPjHjuELooowPI4R5+I0jsJ02bJfyq
-Lc6W4O6F//KA5thGr97m9TARlp3tKdTE01Q+/VJk/ZY3VnenZAU3q1QyycdSrPhd
-mmfDiF88zBzEFa/gnpGiTQ81QmCnFK8lkAw414J6B2NVyFSsJsQcpZ0voQCmbRYY
-EqMRivBXfSYPeuc5hXGA/c0X0LwZdYJm73VGCVCgOnqd5XlG5yNkuTwLRWEq3n9x
-ThdyazH+RdBIB2k2SZmgWAMtH9/XokqtxFqi1Ut39vsQM6nUWCCJSzeUhyNPUVyS
-R7BxXLFqx4QEmNgVLZwoPsv/PIT6bpqUlPSEYIlZ+JqF+uqi+afJgbsfbY2b7dL7
-UkEX14FZWH7w806ZJqGoP+ENR/jGLW9NYx1c/6CwzMxwry3Ier8=
-=PFeK
+iQIzBAEBCgAdFiEEeBMfE1NYuc9RyYt5V7PNbAGpiX4FAmsdluYACgkQV7PNbAGp
+iX6QJQ//W0XgE90u1FUFlhoQBAamw/P8ApBlsK2q/IM0qjr9r58ElK+wna4S1tIM
+8ZDmMcwG/N/En5fmuX9+R7m3fI8H4EIqKSE5D6LAasow7dmz25TOiZoz5SEG9j1y
+JDJAz3OHac0Uj0OHutCHzDoPwPOPKWOrivvQN05ClHNhejbO8hANj7ubmNKscu6M
+nVc1CKXsL2UBdImm6TLBjjAtykO3o1YCbiB0kW29g2HwxTVXjeqtzMU0cn1gODYl
+ZdsN8vBFGNyET/p6vdFcNQHDgwB1tR3gZXOo2ZBic0oCQ4LIxEeiV+gGivRLhUtA
+xBUvolJuNsP9MRCiy1iXuEDs3BdtqXCeIAjRlOVUShUKbjpxiGlNwfAj7NmuZBJk
+L3BwyVXraHDXh8Wcm5nCaLxPzLnvl0ZhuK2TPNNZoz20a+afoS92umB+zkGPoOw3
+JxkoV8g6YpwML/mB9zAiy4EESBmYkYRA3+3qwyzAFFUhJVFd9efAxH/XdapJ2BuZ
+wg1T/aorxgzCh3hDv+JPYIQtRaQ3DyFDO8L/z7n5WY7WrR40mlnVhR++SVDPSXbP
+cXTenbuzwmncYajo2ezyjWEeYPD8sWONDj89nqwTneLPbpcW36usqHo+BpqX5g1U
+0jqqHU8jd7my+ZmDCYEzZAiYmHSgTYhS23PG3xk23OQt0FnUjhs=
+=N6ip
 -----END PGP SIGNATURE-----
