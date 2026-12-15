@@ -59,19 +59,19 @@ Description: Biblioteca compartilhada do C41X0 Linux
 
 Package: c41x0-control-center
 Architecture: all
-Version: 1.0.2
+Version: 1.0.4
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 337
+Installed-Size: 349
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), network-manager, upower, brightnessctl, x11-xserver-utils, xinput, bluez, cups-client, udisks2, xfconf, xfce4-panel
 Recommends: c41x0-software, libglib2.0-bin, inxi, arandr
-Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.2_all.deb
-Size: 58692
-MD5sum: f89b22268acf688bc3033d65171404a8
-SHA1: 6cd6c7a12e5709df06f63e7f37f9ef015a0b0cdd
-SHA256: 52dc470e469f749b0a8f80079ec8ca438c745f2ccf4b87ce68e4661d3f2f5fc3
-SHA512: 8f1bbd403ff57e0b1eaa0f608230d8d02ae70d3a25b7221af9fabb66a62b399359c675a54f3a6db9a853ef5cbe028d297b2854255e83b1ceb0dc031729d6c1be
+Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.4_all.deb
+Size: 60724
+MD5sum: 44c4072ab2f3564d990fd863679f23d0
+SHA1: e8a53cfb077ee9284028a80abb0f0dd93f04d1aa
+SHA256: 9567d9f4a5cf8e21e8a93201eff49fe76145d4105336fb9d3df94efe06c1d8cd
+SHA512: fea3de932956937958bad64c573a264760b7ebb1d1223924a48a042b3cdbbe15c794586d401d33cd1c832bffa6f45a431e25618ba89343259465370f4ead60de
 Homepage: https://c41x0.example
 Description: Painel de Controle do C41X0 Linux
  Central de configurações em GTK3 com aparência clássica e cabeçalho de
@@ -80,43 +80,45 @@ Description: Painel de Controle do C41X0 Linux
 
 Package: c41x0-desktop
 Architecture: all
-Version: 1.0.0-1
+Version: 1.0.2-1
 Priority: optional
 Section: metapackages
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 9
+Installed-Size: 44
 Depends: c41x0-shell, c41x0-control-center, c41x0-software, c41x0-welcome, c41x0-common, c41x0-branding
-Recommends: c41x0-archive-keyring, brave-browser
-Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.0-1_all.deb
-Size: 1916
-MD5sum: be86b65c08ff89a35d55a43c71ee2526
-SHA1: ff10a9aac861bca3356c54d07dbbadff9f7827fe
-SHA256: 972733353d023e70467035ee2919c540c461be1c0503abe57fabdf1511a80eb1
-SHA512: 4ffab961efe08277deb1cbd0ab4ecef50c4df616c5e093230fe03a5eec23c28378996268c565f7097496430aca87cbde36b9098c5b83f0484cc359dd3694bf56
+Recommends: c41x0-archive-keyring, flatpak
+Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.2-1_all.deb
+Size: 9364
+MD5sum: f6188530209809c6fc819443c970b643
+SHA1: 73ccbf77d9d5997cd7db69a790f55220759371c9
+SHA256: 0928e1079d3c4625a9af528d4791343634195c029e56700e78477b95abdf445e
+SHA512: 85be9a0a1240f40da2abacf5050824525947af434c39f8560436dae696999a01f590fb61603054619f238cfe10dd09a899c510afb3ad0f8812aa1d31cff4fb52
 Homepage: https://c41x0.example
 Description: Metapacote do desktop C41X0 Linux
  Reune a shell XFCE customizada, o Painel de Controle e a Central de
  Software. Instalar este pacote e o jeito mais simples de deixar o
  ambiente C41X0 completo em uma instalacao Debian.
- O navegador padrao e o Brave; o Aurora Player (musica e video) tambem
- faz parte da experiencia.
+ O navegador padrao e o Brave (Flatpak com.brave.Browser do Flathub,
+ instalado pela Loja); o Aurora Player (musica e video) tambem faz parte
+ da experiencia. O postinst remove a fonte APT vendor do Brave e migra o
+ perfil do pacote .deb para o Flatpak.
 
 Package: c41x0-shell
 Architecture: all
-Version: 1.0.4
+Version: 1.0.5
 Priority: optional
 Section: x11
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 4291
+Installed-Size: 4500
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-lightdm-1, lightdm, xfce4-session, xfwm4, xfce4-panel, xfdesktop4, xfce4-settings, xfconf, gnome-icon-theme, librsvg2-common
 Recommends: thunar, xfce4-terminal, xfce4-appfinder, xfce4-screenshooter, xfce4-panel-profiles, picom, c41x0-branding, c41x0-welcome, lightdm-gtk-greeter
 Suggests: imagemagick
-Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.4_all.deb
-Size: 1711100
-MD5sum: 7f6d70bc296234e646346611bbbd8d13
-SHA1: d720ac3ffb14934c684b61f05718c936e820a701
-SHA256: 2ec76aa471df0a27e656083bc3265339faa9bee1bb916f12f8a13b4cf420086e
-SHA512: 5419644078e22eb3a8ef10f8f76e071c697861664c5156cd48953b5634ab6b1cb07bc223e3485689875b8681c9a18c287f7bf3c93fdeb7cc50788f47c7901d51
+Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.5_all.deb
+Size: 1716528
+MD5sum: 8e6888d743a7cf7509f06ffb35168e33
+SHA1: 58b63857f2d737eaf7cb7abc7abd17a771ca0d68
+SHA256: af6702ccee422684d768ce10bae7ae9025c0ce9b296707d653bf48e2b62ca836
+SHA512: f188262b6f411fc26c5c735e2c248e2f025605a863df46ed1b962d5155477843b054ea9668d30f1f888b8e452a24dd760c8d4e899e5903ea4f2cf72799d9d6d8
 Homepage: https://c41x0.example
 Description: Tema e configuracoes do shell C41X0
  Tema GTK3 "C41X0 Classic", frame "C41X0 Vidro" para o xfwm4, perfil de
@@ -125,19 +127,19 @@ Description: Tema e configuracoes do shell C41X0
 
 Package: c41x0-software
 Architecture: all
-Version: 1.0.5
+Version: 1.0.6
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 966
+Installed-Size: 1025
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, polkitd | policykit-1, pkexec, appstream, c41x0-common (>= 1.0)
 Recommends: flatpak, libfuse2t64, libnotify-bin
-Filename: pool/main/c/c41x0-software/c41x0-software_1.0.5_all.deb
-Size: 545212
-MD5sum: 887a116cf6d2b61e1dfcbb617f872fdf
-SHA1: 4a14865aaf7b1ab5b06689d94ae20341ecb78fb5
-SHA256: 73b997e364c11a2b9e63e31dc76086db272ca5bdca423e2ab9041a2c040d9424
-SHA512: 0bb863f9b57c11a3000008a40cc282abaa2851c3fd15d1496808c4a03d7bf36266f04a7b3e3ec59e3e53148778bcf3c56f2ba8cecd655ae559b401560e459259
+Filename: pool/main/c/c41x0-software/c41x0-software_1.0.6_all.deb
+Size: 556184
+MD5sum: 73537af4e8a78fbe3e99eaf5474caed7
+SHA1: ec2b7d32bbdeff1bb31434faa0889f0d9ea19fb1
+SHA256: fe186e1558e483db1e2ef6ce044eab5b80727a0502885142413078da6d194cb8
+SHA512: dc5732951f6492375d6d4c5853241de474ad8a189c9079a5e0fae63cc5420213b93f2cf29b740d0c39cca4ecacd04dc90b04562ccf5a44ef629166c37dffe026
 Homepage: https://c41x0.example
 Description: Central de Software do C41X0 Linux
  Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do
