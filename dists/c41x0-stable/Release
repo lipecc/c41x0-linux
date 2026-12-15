@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: c41x0-stable
 Components: main
-Date: Tue, 15 Dec 2026 20:33:27 +0000
+Date: Tue, 15 Dec 2026 20:53:46 +0000
 Description: Repositório APT do C41X0 Linux (c41x0-stable)
 Label: C41X0 Linux
 Origin: C41X0
 Suite: c41x0-stable
 MD5Sum:
- 8197a479b5b16f3caa1dbadcdeccab1a             8021 main/binary-amd64/Packages
- 1b4ce8d97b746d0f810aca65ddc3d3fd             3523 main/binary-amd64/Packages.gz
+ ecc65a853cde3d0a6e4ce3485962f9fa             8021 main/binary-amd64/Packages
+ 49849deed755eae52ba76db7adff8ba3             3521 main/binary-amd64/Packages.gz
 SHA1:
- 170fcb0358739220c947aa8217baab32921d5d0e             8021 main/binary-amd64/Packages
- 002d3757b9120b1277c967f9f504264b7fffb0a3             3523 main/binary-amd64/Packages.gz
+ f84a309d02fd183adbc3675e3982276236f609f0             8021 main/binary-amd64/Packages
+ 2f6282d5ffa7e4a9bf26149059a7dbb7bd07a387             3521 main/binary-amd64/Packages.gz
 SHA256:
- 8329d621268e451b320582bad165d3bbd0f5d9c1b1f14d344f317d36168ba45a             8021 main/binary-amd64/Packages
- db98ed6946bfb100301a4618f0d728e4326eb0ef3ad567cdd02b0a8f8e953e2c             3523 main/binary-amd64/Packages.gz
+ 336dfd1886afdf1b72d9e8eabfcc3c6baf4f41f74ff1a9fea98a6f6ba044b970             8021 main/binary-amd64/Packages
+ 9ad13a80d2b1cb8e3c19c2e50c2dac5316262f908056d7dc5e46e1401079eff0             3521 main/binary-amd64/Packages.gz
 SHA512:
- 03af1853a4d566896426f1ace05fe8975f03e67fd89ef9445303032ced8d4402e6d57d7494c8dfe47c1ee179159ef180ecea51bf2cd22861dffca4548440431d             8021 main/binary-amd64/Packages
- 4405b47cad629eed017b3b104a95793bc0ca0c9a6ef7a8c46998267b36c9e878fe065f367fe281f275e4576e01752646d0b570e2e9d5fd6798f4545fb364fbfe             3523 main/binary-amd64/Packages.gz
+ e0d11df587d00b33d71bd858ae3ad59bbddb085f039364e24dd5a9f6f8d089ec552be919e499df4f56fdd8f59b758a0f80d1f6a94154c87d6ccc918b9cc63dce             8021 main/binary-amd64/Packages
+ 46e5ff04c64d391999d67e8b31d5b110c704abcd774992f8087f39d3e893d4e2ca2841be70d04cf84340b9067cb374ee556b86f6f308ea1fc69c8c91cbe2e864             3521 main/binary-amd64/Packages.gz
