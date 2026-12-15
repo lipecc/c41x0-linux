@@ -125,19 +125,19 @@ Description: Tema e configuracoes do shell C41X0
 
 Package: c41x0-software
 Architecture: all
-Version: 1.0.4
+Version: 1.0.5
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 938
+Installed-Size: 966
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, polkitd | policykit-1, pkexec, appstream, c41x0-common (>= 1.0)
 Recommends: flatpak, libfuse2t64, libnotify-bin
-Filename: pool/main/c/c41x0-software/c41x0-software_1.0.4_all.deb
-Size: 540796
-MD5sum: 7063e34f7436f2fedbe0d0e838aa973e
-SHA1: d0d8b30a3fa0f569c673e77ec1d1c9c0935f43fb
-SHA256: e5c6976e366cc798eaf13ff0c8e9bc88fa8a94594fe7492804ec715e07676915
-SHA512: 861edcc444a218a357f5aea607527acee71cfdb9995bd06f27768c5855d3809e6c1488f453eaa99c262c511cd247fb429e88fdd50f4e2a8204eb6239e98a5aad
+Filename: pool/main/c/c41x0-software/c41x0-software_1.0.5_all.deb
+Size: 545212
+MD5sum: 887a116cf6d2b61e1dfcbb617f872fdf
+SHA1: 4a14865aaf7b1ab5b06689d94ae20341ecb78fb5
+SHA256: 73b997e364c11a2b9e63e31dc76086db272ca5bdca423e2ab9041a2c040d9424
+SHA512: 0bb863f9b57c11a3000008a40cc282abaa2851c3fd15d1496808c4a03d7bf36266f04a7b3e3ec59e3e53148778bcf3c56f2ba8cecd655ae559b401560e459259
 Homepage: https://c41x0.example
 Description: Central de Software do C41X0 Linux
  Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do
