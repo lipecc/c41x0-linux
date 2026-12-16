@@ -59,19 +59,19 @@ Description: Biblioteca compartilhada do C41X0 Linux
 
 Package: c41x0-control-center
 Architecture: all
-Version: 1.0.4
+Version: 1.0.5
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 349
-Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), network-manager, upower, brightnessctl, x11-xserver-utils, xinput, bluez, cups-client, udisks2, xfconf, xfce4-panel
+Installed-Size: 358
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), network-manager, upower, brightnessctl, x11-xserver-utils, xinput, bluez, cups-client, udisks2, xfconf, xfce4-panel, ufw
 Recommends: c41x0-software, libglib2.0-bin, inxi, arandr
-Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.4_all.deb
-Size: 60724
-MD5sum: 44c4072ab2f3564d990fd863679f23d0
-SHA1: e8a53cfb077ee9284028a80abb0f0dd93f04d1aa
-SHA256: 9567d9f4a5cf8e21e8a93201eff49fe76145d4105336fb9d3df94efe06c1d8cd
-SHA512: fea3de932956937958bad64c573a264760b7ebb1d1223924a48a042b3cdbbe15c794586d401d33cd1c832bffa6f45a431e25618ba89343259465370f4ead60de
+Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.5_all.deb
+Size: 62992
+MD5sum: f58e0d20cd0013e83d67dac7a2f58471
+SHA1: a1480ed2ec135785a614a66f14681f521d8bb269
+SHA256: 35605110a29d63f17b4a3721840535e00db3b0e3160877642afc5625968600e7
+SHA512: cc322a4431267d33ca98ffdaf5c1f2611c69595b010e77fc54388ac2f764d0aa26ad6c51f6f65305d4a78428f351716b9871a65804d846c2fd866cd7aefc8616
 Homepage: https://c41x0.example
 Description: Painel de Controle do C41X0 Linux
  Central de configurações em GTK3 com aparência clássica e cabeçalho de
@@ -80,19 +80,19 @@ Description: Painel de Controle do C41X0 Linux
 
 Package: c41x0-desktop
 Architecture: all
-Version: 1.0.2-1
+Version: 1.0.3-1
 Priority: optional
 Section: metapackages
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 44
+Installed-Size: 51
 Depends: c41x0-shell, c41x0-control-center, c41x0-software, c41x0-welcome, c41x0-common, c41x0-branding
 Recommends: c41x0-archive-keyring, flatpak
-Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.2-1_all.deb
-Size: 9364
-MD5sum: f6188530209809c6fc819443c970b643
-SHA1: 73ccbf77d9d5997cd7db69a790f55220759371c9
-SHA256: 0928e1079d3c4625a9af528d4791343634195c029e56700e78477b95abdf445e
-SHA512: 85be9a0a1240f40da2abacf5050824525947af434c39f8560436dae696999a01f590fb61603054619f238cfe10dd09a899c510afb3ad0f8812aa1d31cff4fb52
+Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.3-1_all.deb
+Size: 11144
+MD5sum: 08914e89543d4dffe1ba9c8b52205ccb
+SHA1: eb300e5e955ac2cb4f8be043518dda6266ab9faf
+SHA256: 2e13039055893443e18c8c4289cbcebedcc57fec8d2c9f12e394ef41cb689179
+SHA512: d1dbd572bf97fce3b655a6825faef78725018dddd8eb2d80c8de03698a7b63f595567c0a5a28a853e5946fe89a60999ca5d0e48c0c1fcdefdc8acd80f12bf08d
 Homepage: https://c41x0.example
 Description: Metapacote do desktop C41X0 Linux
  Reune a shell XFCE customizada, o Painel de Controle e a Central de
@@ -105,20 +105,20 @@ Description: Metapacote do desktop C41X0 Linux
 
 Package: c41x0-shell
 Architecture: all
-Version: 1.0.5
+Version: 1.0.7
 Priority: optional
 Section: x11
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 4500
+Installed-Size: 4522
 Depends: python3, python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-3.0, gir1.2-lightdm-1, lightdm, xfce4-session, xfwm4, xfce4-panel, xfdesktop4, xfce4-settings, xfconf, gnome-icon-theme, librsvg2-common
 Recommends: thunar, xfce4-terminal, xfce4-appfinder, xfce4-screenshooter, xfce4-panel-profiles, picom, c41x0-branding, c41x0-welcome, lightdm-gtk-greeter
 Suggests: imagemagick
-Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.5_all.deb
-Size: 1716528
-MD5sum: 8e6888d743a7cf7509f06ffb35168e33
-SHA1: 58b63857f2d737eaf7cb7abc7abd17a771ca0d68
-SHA256: af6702ccee422684d768ce10bae7ae9025c0ce9b296707d653bf48e2b62ca836
-SHA512: f188262b6f411fc26c5c735e2c248e2f025605a863df46ed1b962d5155477843b054ea9668d30f1f888b8e452a24dd760c8d4e899e5903ea4f2cf72799d9d6d8
+Filename: pool/main/c/c41x0-shell/c41x0-shell_1.0.7_all.deb
+Size: 1719384
+MD5sum: f728ac1e52257989c1c04a9b3410510a
+SHA1: f063b89365c16c5fd1170ce7fca4dc757ef9df89
+SHA256: 2799a335a9ef470f95b17fdaeb4fb4484940cf2f93c9e66410d45dad03eac4e4
+SHA512: 248a5212c99535e03834102e68e441aadf962a4fc5cd2e2fd84f3dae1a9101de938188bed9557ed4fd57255262ae031838cc342cbce350eebf0145112c415419
 Homepage: https://c41x0.example
 Description: Tema e configuracoes do shell C41X0
  Tema GTK3 "C41X0 Classic", frame "C41X0 Vidro" para o xfwm4, perfil de
@@ -127,19 +127,19 @@ Description: Tema e configuracoes do shell C41X0
 
 Package: c41x0-software
 Architecture: all
-Version: 1.0.6
+Version: 1.0.7
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 1025
+Installed-Size: 1036
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, apt, polkitd | policykit-1, pkexec, appstream, c41x0-common (>= 1.0)
 Recommends: flatpak, libfuse2t64, libnotify-bin
-Filename: pool/main/c/c41x0-software/c41x0-software_1.0.6_all.deb
-Size: 556184
-MD5sum: 73537af4e8a78fbe3e99eaf5474caed7
-SHA1: ec2b7d32bbdeff1bb31434faa0889f0d9ea19fb1
-SHA256: fe186e1558e483db1e2ef6ce044eab5b80727a0502885142413078da6d194cb8
-SHA512: dc5732951f6492375d6d4c5853241de474ad8a189c9079a5e0fae63cc5420213b93f2cf29b740d0c39cca4ecacd04dc90b04562ccf5a44ef629166c37dffe026
+Filename: pool/main/c/c41x0-software/c41x0-software_1.0.7_all.deb
+Size: 558880
+MD5sum: 7150a2c22441eec33490c2777a94adba
+SHA1: 3154ed5ef0e8d8613db23406824986161db0854e
+SHA256: 4689495180752236229e2884d498caeafc96c989a25fc8ecdb3b0842afdf93b2
+SHA512: 6d3a75356b812727808160c15f9d446e39062657ffbb644df589d711d3edece3dde1a63c2e5bd1ead93000a8abe91ce204a24d25bd98b8d22b7725b1217186ab
 Homepage: https://c41x0.example
 Description: Central de Software do C41X0 Linux
  Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do
