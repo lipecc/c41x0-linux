@@ -84,18 +84,18 @@ Description: Configuracao e tema C41X0 para o instalador Calamares
 
 Package: c41x0-common
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: python
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 129
+Installed-Size: 156
 Depends: python3:any, python3-gi, gir1.2-gtk-3.0
-Filename: pool/main/c/c41x0-common/c41x0-common_1.0.1_all.deb
-Size: 27820
-MD5sum: 795b1475ec72e5c03ba671201d5c5257
-SHA1: df1d4948adf3a2fef66ec09ebbdb828898ccec4e
-SHA256: cc4f6deb4aa798ecff5cb167739ed54e5148b4888fb07d2465005c3c4ee1dde9
-SHA512: 8110f401f0b4c502d27a557a136bc8e11c654aed9e4020a636b2b047360c0b6cdea3e079f2c5e9c064f4928c329075685ae3785eeae65fd35f71ebc550dd37d9
+Filename: pool/main/c/c41x0-common/c41x0-common_1.0.2_all.deb
+Size: 33600
+MD5sum: 4cd5708f8286338c0fb6ed3c9cd5bc17
+SHA1: f639e4e0958f3b38c5739721562a8b0d71f7df09
+SHA256: e74a6d2bc167d9fd98a2f349a6ef9410d36e03f99899fdd99968b55e9ba916ae
+SHA512: 61d4c02686686f541319230796b2564db5c8b89e9bb5b6ad07490f360c1345ef39e3e159e9249d67d551d042e01a879f15eb07ae87464016e1b3343f6bcef547
 Homepage: https://c41x0.example
 Description: Biblioteca compartilhada do C41X0 Linux
  Caminhos XDG, configuração TOML, tokens de tema, logging e backends de
@@ -103,19 +103,19 @@ Description: Biblioteca compartilhada do C41X0 Linux
 
 Package: c41x0-control-center
 Architecture: all
-Version: 1.0.5
+Version: 1.0.6
 Priority: optional
 Section: admin
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 358
+Installed-Size: 365
 Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-3.0, c41x0-common (>= 1.0), network-manager, upower, brightnessctl, x11-xserver-utils, xinput, bluez, cups-client, udisks2, xfconf, xfce4-panel, ufw
 Recommends: c41x0-software, libglib2.0-bin, inxi, arandr
-Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.5_all.deb
-Size: 62992
-MD5sum: f58e0d20cd0013e83d67dac7a2f58471
-SHA1: a1480ed2ec135785a614a66f14681f521d8bb269
-SHA256: 35605110a29d63f17b4a3721840535e00db3b0e3160877642afc5625968600e7
-SHA512: cc322a4431267d33ca98ffdaf5c1f2611c69595b010e77fc54388ac2f764d0aa26ad6c51f6f65305d4a78428f351716b9871a65804d846c2fd866cd7aefc8616
+Filename: pool/main/c/c41x0-control-center/c41x0-control-center_1.0.6_all.deb
+Size: 64208
+MD5sum: 68989b998668781b129a2ec71c2a5c1c
+SHA1: 1d0c1add319867303061efd7a6d3842616346c3f
+SHA256: b3ae77de76480b306d9fa9e97901f1cd98610c3297cf6eff4e8dd8396f855ca9
+SHA512: 1be125151742eded7d70afa023bceb3dafb329f4f523e4e1b2cb408dace72ab3ea15ccea86e6a9b069b9232df166ee6f80ee8118e95059b40e09461106a90ed2
 Homepage: https://c41x0.example
 Description: Painel de Controle do C41X0 Linux
  Central de configurações em GTK3 com aparência clássica e cabeçalho de
@@ -124,19 +124,19 @@ Description: Painel de Controle do C41X0 Linux
 
 Package: c41x0-desktop
 Architecture: all
-Version: 1.0.3-1
+Version: 1.0.4-1
 Priority: optional
 Section: metapackages
 Maintainer: C41X0 Team <dev@c41x0.example>
 Installed-Size: 51
-Depends: c41x0-shell, c41x0-control-center, c41x0-software, c41x0-welcome, c41x0-common, c41x0-branding
+Depends: c41x0-shell, c41x0-control-center, c41x0-software, c41x0-welcome, c41x0-task-manager, c41x0-common, onboard, onboard-data, gir1.2-atspi-2.0, at-spi2-core, c41x0-branding
 Recommends: c41x0-archive-keyring, flatpak
-Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.3-1_all.deb
-Size: 11144
-MD5sum: 08914e89543d4dffe1ba9c8b52205ccb
-SHA1: eb300e5e955ac2cb4f8be043518dda6266ab9faf
-SHA256: 2e13039055893443e18c8c4289cbcebedcc57fec8d2c9f12e394ef41cb689179
-SHA512: d1dbd572bf97fce3b655a6825faef78725018dddd8eb2d80c8de03698a7b63f595567c0a5a28a853e5946fe89a60999ca5d0e48c0c1fcdefdc8acd80f12bf08d
+Filename: pool/main/c/c41x0-desktop/c41x0-desktop_1.0.4-1_all.deb
+Size: 11456
+MD5sum: e16c93e8ee5e2062f0647514ee5b47ff
+SHA1: 7a242407940b647a45919db2c558086643a59a0b
+SHA256: bc1b737de6c6aaaab546a232e4fb29f13f4ebfc482be14d17c631f630ac9b656
+SHA512: 615f500230f364dfef64ff9172d207ef112a7a9e7c45b71aed65e04995104fa57bb148428f413cec6877a32a3139fd349452af6ef2f9cb849b376d675e16e8af
 Homepage: https://c41x0.example
 Description: Metapacote do desktop C41X0 Linux
  Reune a shell XFCE customizada, o Painel de Controle e a Central de
@@ -189,6 +189,28 @@ Description: Central de Software do C41X0 Linux
  Interface GTK3 para descobrir, instalar e atualizar pacotes do Debian e do
  repositório C41X0. Usa índice SQLite local com FTS5 e executa operações
  privilegiadas por um helper próprio via polkit.
+
+Package: c41x0-task-manager
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 522
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, c41x0-common (>= 1.0.2), procps, polkitd | policykit-1, pkexec
+Recommends: wmctrl, x11-utils
+Filename: pool/main/c/c41x0-task-manager/c41x0-task-manager_1.0.0_all.deb
+Size: 360536
+MD5sum: dc12bfc4e6836fa568b9d0aa1200bd4b
+SHA1: 0a52913462787c4d63abdd3807a00e39076bd076
+SHA256: ed053b4d01c386a784115567495ffc2af63f8394839c04acf9d3ed1d4afd7293
+SHA512: cdb2973cb338274bd35d8ad08dd23377583ee41696c7538f7b64b828e5d2dd3fb8d4411d19259390ec6ccf535dc47c11d569247dd97e175b2c7f4a29f5489a26
+Homepage: https://c41x0.example
+Description: Gerenciador de tarefas do C41X0 Linux
+ Monitor do sistema em GTK3 com sete seções: resumo, aplicativos,
+ processos, desempenho, rede, serviços e usuários. Lê /proc, systemd e
+ logind sem root e usa polkit para encerrar processos, mudar prioridade,
+ controlar serviços e encerrar sessões.
 
 Package: c41x0-welcome
 Architecture: all
