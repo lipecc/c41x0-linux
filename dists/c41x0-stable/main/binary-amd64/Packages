@@ -1,3 +1,26 @@
+Package: aurora-player
+Architecture: amd64
+Version: 1.1.1
+Priority: optional
+Section: sound
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 229432
+Depends: python3 (>= 3.11), c41x0-common (>= 1.0), ca-certificates, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, python3-pyside6.qtnetwork, python3-pyside6.qtdbus, python3-pyside6.qtwidgets, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Filename: pool/main/a/aurora-player/aurora-player_1.1.1_amd64.deb
+Size: 79948916
+MD5sum: 3b7e9d972e2177cfcd64c6703a1d81ff
+SHA1: 92ba81a2d533240b5432f925c263a719a7e75d30
+SHA256: 2dfadbf17df2927936ada4ad83e85fe2d9d084bc5fceb0fcc754a5edc5df21d4
+SHA512: 9c32b65ee27746c605aeff1cd7833b44b1d23aa4b1accc3c7fd6f4f72c12ba4d526cabe30631387048255bfd336835624a5985d495f5fa82636a3565444f44f6
+Homepage: https://c41x0.example/aurora
+Description: Aurora Player — reprodutor de mídia do C41X0 Linux
+ Reprodutor original em Qt6/QML com engine própria embarcada: o pacote traz
+ o mpv com os codecs (libav*) e o yt-dlp em /usr/lib/aurora-player, sem
+ depender de mpv/yt-dlp instalados no sistema. Toca arquivos locais,
+ playlists M3U/PLS e links de vídeo/música. Mantém biblioteca local em
+ SQLite e integra com MPRIS2. Interface leve, pensada para o notebook
+ Positivo C41X0.
+
 Package: c41x0-archive-keyring
 Architecture: all
 Version: 1.0.0
@@ -16,6 +39,27 @@ Description: Chave GPG do repositorio APT do C41X0 Linux
  Instala /usr/share/keyrings/c41x0-archive-keyring.gpg, usada pelo
  sources.list.d/c41x0.sources para verificar os pacotes dos canais
  c41x0-stable e c41x0-edge. A chave privada nunca entra no pacote.
+
+Package: c41x0-branding
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: x11
+Maintainer: C41X0 Team <dev@c41x0.example>
+Installed-Size: 59137
+Recommends: fonts-liberation
+Suggests: c41x0-shell
+Filename: pool/main/c/c41x0-branding/c41x0-branding_1.0.0_all.deb
+Size: 60318984
+MD5sum: 9a523ecbfd39c2803cd67529a6c11126
+SHA1: a138c8d5a98062d0f34bc0ab9614131ba1956646
+SHA256: 87f911a6d055476674e2cad0abe0641b7818f9bb63b9b4f7dce841125795a3f7
+SHA512: 36208afd27613c1a0ef23756c1d2fc141f7aa0d0ced6118b6d913e32e09877c1721c1223037c6b037e0df334ae58035a8945e275f2a43ebe921fb5713f0483cf
+Homepage: https://c41x0.example
+Description: Identidade visual do C41X0 Linux
+ Logo original, wallpapers (4032x2268), versao canonica e metadados
+ complementares de os-release. Todo o material e textual (SVG/INI/mk) e
+ licenciado para redistribuicao.
 
 Package: c41x0-calamares-config
 Architecture: all
