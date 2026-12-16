@@ -84,18 +84,18 @@ Description: Configuracao e tema C41X0 para o instalador Calamares
 
 Package: c41x0-common
 Architecture: all
-Version: 1.0.0
+Version: 1.0.1
 Priority: optional
 Section: python
 Maintainer: C41X0 Team <dev@c41x0.example>
-Installed-Size: 76
+Installed-Size: 129
 Depends: python3:any, python3-gi, gir1.2-gtk-3.0
-Filename: pool/main/c/c41x0-common/c41x0-common_1.0.0_all.deb
-Size: 16652
-MD5sum: 12e57cf64082b1339d6448b9c3b172ba
-SHA1: c2fb58812319720f10f7b739ef7f577f2aac6a48
-SHA256: d53313231708acf92ba5f7ac104c74ece46dfeb9272390b406eb76ccb91febf5
-SHA512: ccfee5752b7ee944498c87c3c85829ec879f96c102f6923d1a29411c8a774963b32798342a7581524edaa07a7832502f0e1b204f78365462fdc74ebb5c4d0f40
+Filename: pool/main/c/c41x0-common/c41x0-common_1.0.1_all.deb
+Size: 27820
+MD5sum: 795b1475ec72e5c03ba671201d5c5257
+SHA1: df1d4948adf3a2fef66ec09ebbdb828898ccec4e
+SHA256: cc4f6deb4aa798ecff5cb167739ed54e5148b4888fb07d2465005c3c4ee1dde9
+SHA512: 8110f401f0b4c502d27a557a136bc8e11c654aed9e4020a636b2b047360c0b6cdea3e079f2c5e9c064f4928c329075685ae3785eeae65fd35f71ebc550dd37d9
 Homepage: https://c41x0.example
 Description: Biblioteca compartilhada do C41X0 Linux
  Caminhos XDG, configuração TOML, tokens de tema, logging e backends de
